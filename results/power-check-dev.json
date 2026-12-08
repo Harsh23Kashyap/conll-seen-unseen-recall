@@ -1,0 +1,10 @@
+{
+ "within_bucket_drop_points_dev": 3.6272577632039282,
+ "bootstrap_sd_dev": 1.7580637845394615,
+ "dev_documents": 73,
+ "eval_documents": 218,
+ "projected_sd_eval": 1.017343959919749,
+ "projected_halfwidth_eval": 1.993994161442708,
+ "mde_points_80pct_vs_threshold_1": 3.8485630877752968,
+ "min_documents_for_halfwidth_2": 217
+}

@@ -1,0 +1,262 @@
+{
+ "validator": "validate/validate_extension.py",
+ "label": "separately implemented local validation",
+ "inputs": {
+  "results/run-1/per_document.json": "08a5ddb568560fadf135a061c5967bd1fe326cff7f97e7652cf463083cc6e4d4",
+  "results/run-1/summary.json": "1880ab49b2fc2a63ed1df1e5db8477a2d7d1cc7722d8c40a367a82d89089f9c6",
+  "results/amendment-1-mechanism/mechanism-check.json": "4d99bd9987e40146d0ac649ec49368594002d3920475f99b4827b5f9782d5e35",
+  "cache/datasets/acl2023_conllpp-d9ddf55/dataset/non_tabular_conll/eng.testb": "b032c49f0b3f4ef079b63e19be3ab6c52f72e24da5c394e2b15a9d49f3586dcb",
+  "cache/datasets/acl2023_conllpp-d9ddf55/dataset/conllpp.txt": "bd08b7a49358e54f3f0a41e8431880ce85709e38b08a178f7f5e698d2e98353b",
+  "cache/datasets/acl2023_conllpp-d9ddf55/dataset/non_tabular_conll/eng.train": "90f4cdcaf844d16a2981727ee793be3131af511057f778c63e5de338c15d97f1"
+ },
+ "passed": true,
+ "checks": [
+  {
+   "name": "conll2003 input hash matches PROTOCOL.md",
+   "ok": true,
+   "detail": "b032c49f0b3f4ef079b63e19be3ab6c52f72e24da5c394e2b15a9d49f3586dcb"
+  },
+  {
+   "name": "conllpp input hash matches PROTOCOL.md",
+   "ok": true,
+   "detail": "bd08b7a49358e54f3f0a41e8431880ce85709e38b08a178f7f5e698d2e98353b"
+  },
+  {
+   "name": "sealed files unchanged",
+   "ok": true,
+   "detail": "8 of 8 match"
+  },
+  {
+   "name": "conll2003 document count in raw file",
+   "ok": true,
+   "detail": "160"
+  },
+  {
+   "name": "conllpp document count in raw file",
+   "ok": true,
+   "detail": "131"
+  },
+  {
+   "name": "conll2003 cohort size",
+   "ok": true,
+   "detail": "120 rows, expected 120"
+  },
+  {
+   "name": "conll2003 per-document gold counts and buckets match raw data in order",
+   "ok": true,
+   "detail": "mismatched rows [] of 120"
+  },
+  {
+   "name": "conll2003 per-document identities",
+   "ok": true,
+   "detail": "gold_seen+gold_unseen=n_gold, hit_seen+hit_unseen=tp, hits<=gold, tp<=min(pred,gold); bad []"
+  },
+  {
+   "name": "conll2003 summary counts equal per-document sums",
+   "ok": true,
+   "detail": "{\"tp\": 2431, \"n_pred\": 2692, \"n_gold\": 2658, \"gold_seen\": 1344, \"hit_seen\": 1288, \"gold_unseen\": 1314, \"hit_unseen\": 1143}"
+  },
+  {
+   "name": "conll2003 F1, recall, bucket recalls, unseen share",
+   "ok": true,
+   "detail": "all within 1e-9"
+  },
+  {
+   "name": "conll2003 unseen-mention floor (>= 300)",
+   "ok": true,
+   "detail": "1314"
+  },
+  {
+   "name": "conllpp cohort size",
+   "ok": true,
+   "detail": "98 rows, expected 98"
+  },
+  {
+   "name": "conllpp per-document gold counts and buckets match raw data in order",
+   "ok": true,
+   "detail": "mismatched rows [] of 98"
+  },
+  {
+   "name": "conllpp per-document identities",
+   "ok": true,
+   "detail": "gold_seen+gold_unseen=n_gold, hit_seen+hit_unseen=tp, hits<=gold, tp<=min(pred,gold); bad []"
+  },
+  {
+   "name": "conllpp summary counts equal per-document sums",
+   "ok": true,
+   "detail": "{\"tp\": 2355, \"n_pred\": 2782, \"n_gold\": 2782, \"gold_seen\": 1044, \"hit_seen\": 985, \"gold_unseen\": 1738, \"hit_unseen\": 1370}"
+  },
+  {
+   "name": "conllpp F1, recall, bucket recalls, unseen share",
+   "ok": true,
+   "detail": "all within 1e-9"
+  },
+  {
+   "name": "conllpp unseen-mention floor (>= 300)",
+   "ok": true,
+   "detail": "1738"
+  },
+  {
+   "name": "summary within_drop_points",
+   "ok": true,
+   "detail": "reported 5.654993451050306, recomputed 5.654993451050306"
+  },
+  {
+   "name": "summary recall_drop_points",
+   "ok": true,
+   "detail": "reported 6.808414190115009, recomputed 6.808414190115009"
+  },
+  {
+   "name": "summary mix_part_points",
+   "ok": true,
+   "detail": "reported 1.1534207390647033, recomputed 1.1534207390647033"
+  },
+  {
+   "name": "summary delta_f1",
+   "ok": true,
+   "detail": "reported -6.8521975761794875, recomputed -6.852197576179471"
+  },
+  {
+   "name": "summary mix_share",
+   "ok": true,
+   "detail": "reported 0.16941107089802648, recomputed 0.16941107089802648"
+  },
+  {
+   "name": "D_within bootstrap interval reproduced by an independent bootstrap (seed 12345)",
+   "ok": true,
+   "detail": "independent [2.6909449739126012, 8.641411934872734], reported [2.736312454650014, 8.653831619897968], tolerance 0.5"
+  },
+  {
+   "name": "decision rule: H_drift (lower bound above 1.0) under both intervals",
+   "ok": true,
+   "detail": "lower bounds 2.691 and 2.736"
+  },
+  {
+   "name": "mechanism check point value",
+   "ok": true,
+   "detail": "reported 8.84703196347032, recomputed 8.84703196347032"
+  },
+  {
+   "name": "mechanism check interval and pass",
+   "ok": true,
+   "detail": "independent [6.024541972948649, 11.832655046531414], reported [6.088297111886398, 11.632944075475782]"
+  },
+  {
+   "name": "ordering check dF1 < 0",
+   "ok": true,
+   "detail": "-6.852"
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder: swap the first two CoNLL-2003 document rows",
+   "rejected": true,
+   "failed_checks": [
+    "conll2003 per-document gold counts and buckets match raw data in order"
+   ]
+  },
+  {
+   "name": "score change: one fewer true positive in one CoNLL++ document",
+   "rejected": true,
+   "failed_checks": [
+    "conllpp summary counts equal per-document sums",
+    "conllpp F1, recall, bucket recalls, unseen share",
+    "summary within_drop_points",
+    "summary recall_drop_points",
+    "summary delta_f1",
+    "summary mix_share"
+   ]
+  },
+  {
+   "name": "score change: D_within in summary.json raised by 0.5",
+   "rejected": true,
+   "failed_checks": [
+    "summary within_drop_points"
+   ]
+  },
+  {
+   "name": "membership change: one CoNLL++ document replaced by a copy of another",
+   "rejected": true,
+   "failed_checks": [
+    "conllpp per-document gold counts and buckets match raw data in order",
+    "conllpp summary counts equal per-document sums",
+    "conllpp F1, recall, bucket recalls, unseen share",
+    "summary within_drop_points",
+    "summary recall_drop_points",
+    "summary mix_part_points",
+    "summary delta_f1",
+    "summary mix_share"
+   ]
+  },
+  {
+   "name": "membership change: last CoNLL-2003 document removed",
+   "rejected": true,
+   "failed_checks": [
+    "conll2003 cohort size",
+    "conll2003 per-document gold counts and buckets match raw data in order",
+    "conll2003 summary counts equal per-document sums",
+    "conll2003 F1, recall, bucket recalls, unseen share",
+    "summary within_drop_points",
+    "summary recall_drop_points",
+    "summary mix_part_points",
+    "summary delta_f1",
+    "summary mix_share",
+    "mechanism check point value"
+   ]
+  },
+  {
+   "name": "label flip: one hit mention moved from unseen to seen",
+   "rejected": true,
+   "failed_checks": [
+    "conll2003 per-document gold counts and buckets match raw data in order",
+    "conll2003 summary counts equal per-document sums",
+    "conll2003 F1, recall, bucket recalls, unseen share",
+    "summary within_drop_points",
+    "summary mix_part_points",
+    "summary mix_share",
+    "mechanism check point value"
+   ]
+  }
+ ],
+ "recomputed": {
+  "primary_endpoint": 5.654993451050306,
+  "primary_ci95_independent_bootstrap": [
+   2.6909449739126012,
+   8.641411934872734
+  ],
+  "recall_drop_points": 6.808414190115009,
+  "mix_part_points": 1.1534207390647033,
+  "delta_f1": -6.852197576179471,
+  "f1_conll2003": 90.8785046728972,
+  "f1_conllpp": 84.65132997843278,
+  "mechanism_gap_points": 8.84703196347032,
+  "mechanism_ci95_independent_bootstrap": [
+   6.024541972948649,
+   11.832655046531414
+  ],
+  "counts": {
+   "conll2003": {
+    "tp": 2431,
+    "n_pred": 2692,
+    "n_gold": 2658,
+    "gold_seen": 1344,
+    "hit_seen": 1288,
+    "gold_unseen": 1314,
+    "hit_unseen": 1143
+   },
+   "conllpp": {
+    "tp": 2355,
+    "n_pred": 2782,
+    "n_gold": 2782,
+    "gold_seen": 1044,
+    "hit_seen": 985,
+    "gold_unseen": 1738,
+    "hit_unseen": 1370
+   }
+  }
+ },
+ "not_checked": [
+  "true positives and predicted counts against the tagger (needs model inference; the clean rerun covers them)",
+  "the bootstrap draws themselves (seeded RNG of the producer is not reproduced; an independent bootstrap is compared with tolerance 0.5 points)"
+ ]
+}

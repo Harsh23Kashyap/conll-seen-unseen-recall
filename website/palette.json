@@ -1,0 +1,136 @@
+{
+ "pairs": [
+  {
+   "name": "light ink on bg",
+   "fg": "#1b1a17",
+   "bg": "#f7f5ef",
+   "kind": "text"
+  },
+  {
+   "name": "light muted on bg",
+   "fg": "#56534b",
+   "bg": "#f7f5ef",
+   "kind": "text"
+  },
+  {
+   "name": "light accent text on bg",
+   "fg": "#0e04c1",
+   "bg": "#f7f5ef",
+   "kind": "text"
+  },
+  {
+   "name": "light hairline on bg",
+   "fg": "#8a867b",
+   "bg": "#f7f5ef",
+   "kind": "ui"
+  },
+  {
+   "name": "light seen bar on bg",
+   "fg": "#56534b",
+   "bg": "#f7f5ef",
+   "kind": "ui"
+  },
+  {
+   "name": "light ink on raised",
+   "fg": "#1b1a17",
+   "bg": "#ffffff",
+   "kind": "text"
+  },
+  {
+   "name": "light muted on raised",
+   "fg": "#56534b",
+   "bg": "#ffffff",
+   "kind": "text"
+  },
+  {
+   "name": "light accent text on raised",
+   "fg": "#0e04c1",
+   "bg": "#ffffff",
+   "kind": "text"
+  },
+  {
+   "name": "light hairline on raised",
+   "fg": "#8a867b",
+   "bg": "#ffffff",
+   "kind": "ui"
+  },
+  {
+   "name": "light seen bar on raised",
+   "fg": "#56534b",
+   "bg": "#ffffff",
+   "kind": "ui"
+  },
+  {
+   "name": "light button text on accent",
+   "fg": "#f7f5ef",
+   "bg": "#0e04c1",
+   "kind": "text"
+  },
+  {
+   "name": "dark ink on bg",
+   "fg": "#ecebe6",
+   "bg": "#15151a",
+   "kind": "text"
+  },
+  {
+   "name": "dark muted on bg",
+   "fg": "#b0aea6",
+   "bg": "#15151a",
+   "kind": "text"
+  },
+  {
+   "name": "dark accent text on bg",
+   "fg": "#aaa6ff",
+   "bg": "#15151a",
+   "kind": "text"
+  },
+  {
+   "name": "dark hairline on bg",
+   "fg": "#7b7984",
+   "bg": "#15151a",
+   "kind": "ui"
+  },
+  {
+   "name": "dark seen bar on bg",
+   "fg": "#b0aea6",
+   "bg": "#15151a",
+   "kind": "ui"
+  },
+  {
+   "name": "dark ink on raised",
+   "fg": "#ecebe6",
+   "bg": "#1e1e25",
+   "kind": "text"
+  },
+  {
+   "name": "dark muted on raised",
+   "fg": "#b0aea6",
+   "bg": "#1e1e25",
+   "kind": "text"
+  },
+  {
+   "name": "dark accent text on raised",
+   "fg": "#aaa6ff",
+   "bg": "#1e1e25",
+   "kind": "text"
+  },
+  {
+   "name": "dark hairline on raised",
+   "fg": "#7b7984",
+   "bg": "#1e1e25",
+   "kind": "ui"
+  },
+  {
+   "name": "dark seen bar on raised",
+   "fg": "#b0aea6",
+   "bg": "#1e1e25",
+   "kind": "ui"
+  },
+  {
+   "name": "dark button text on accent",
+   "fg": "#15151a",
+   "bg": "#aaa6ff",
+   "kind": "text"
+  }
+ ]
+}

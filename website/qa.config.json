@@ -1,0 +1,17 @@
+{
+  "base": "/",
+  "readySelector": "#app[data-ready]",
+  "retrySelector": "#retry",
+  "errorSelector": "#error",
+  "storageKeys": ["conllpp-recall-desk"],
+  "steps": [
+    {"name": "pick a CoNLL-2003 document", "actions": [{"select": ["#case-a", "conll2003:2"]}], "expect": [{"text": ["#case-a-title", "CoNLL-2003 test document 3 of 120"]}, {"text": ["#case-a-body", "found 15 of 16"]}]},
+    {"name": "compare with the CoNLL++ cohort", "actions": [{"select": ["#case-b", "set:conllpp"]}], "expect": [{"text": ["#case-b-title", "Whole CoNLL\\+\\+ cohort"]}, {"text": ["#compare-line", "368 of 1,738"]}]},
+    {"name": "open the saved case", "actions": [{"click": "#open-saved"}], "expect": [{"text": ["#case-a-title", "CoNLL\\+\\+ document"]}]},
+    {"name": "open methods and limits", "actions": [{"click": "details summary"}], "expect": [{"visible": "details[open] li"}]}
+  ],
+  "motion": {"reducedExpect": [{"hidden": "#play"}], "play": "#play", "pausedExpect": [{"text": ["#playstate", "paused"]}]},
+  "export": {"trigger": "#export", "checker": "python3 website/tools/check_export.py {file}"},
+  "colorSchemes": ["dark"],
+  "minTabStops": 8
+}

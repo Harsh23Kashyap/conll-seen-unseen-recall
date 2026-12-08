@@ -1,0 +1,46 @@
+{
+  "paper": {
+    "title": "Do CoNLL-2003 Named Entity Taggers Still Work Well in 2023?",
+    "version": "arXiv 2212.09747v2",
+    "url": "https://arxiv.org/abs/2212.09747v2",
+    "pdf_sha256": "7bb375fb6c4bc15489adc09d99e7d74632370d4bbe01029713a3e1dc03c1edde"
+  },
+  "depth": "express",
+  "sections_read": [
+    "Abstract",
+    "1 Introduction (with Table 1 and Figure 1)",
+    "2 Annotating a New Test Set to Measure Generalization (with Table 2)",
+    "Figure 2",
+    "3 Experimental Setup",
+    "4 What Ingredients are Needed for Good Generalization? (opening paragraph)",
+    "8 Conclusion and Future Directions",
+    "Limitations",
+    "Appendix C.1 CoNLL-2003 vs CoNLL++ (Table 5)"
+  ],
+  "pages_total": 16,
+  "pages_read": 6,
+  "pages_skimmed": 10,
+  "pages_read_list": [1, 2, 3, 4, 9, 15],
+  "pages_skimmed_list": [5, 6, 7, 8, 10, 11, 12, 13, 14, 16],
+  "figures_total": 5,
+  "figures_inspected": ["Figure 2 (test_results_grouped_subplot.png, viewed as image)"],
+  "code": {
+    "repo": "https://github.com/ShuhengL/acl2023_conllpp",
+    "commit": "d9ddf5523d353d64b62ada6656b83850cd79bad1",
+    "license": "none (no LICENSE file; README permits use for replication)",
+    "files_read": [
+      {"path": "README.md", "lines": 18},
+      {"path": "dataset/README.md", "lines": 12}
+    ]
+  },
+  "excluded": [
+    {"path": "Sections 4.1 to 4.3 and 5 (model size, architecture, fine-tuning examples, adaptive overfitting, temporal drift)", "reason": "not the reproduced result; skimmed at express depth"},
+    {"path": "Appendix A, B, C.2 to C.5", "reason": "tabular data, hyperparameter search and secondary result tables; skimmed"},
+    {"path": "repository code", "reason": "the repository releases data only, no code"}
+  ],
+  "open_questions": [
+    "Which CoNLL-2003 test file the paper used for the 'CoNLL-2003' column: the original eng.testb (Reuters, not in the repository) or the non-tabular version; footnote 1 says Figure 2 results were not affected by removing tabular data.",
+    "CoNLL++ stores token start and end offsets in place of POS and chunk columns; the reader must take column 1 as the token and the last column as the IOB1 tag.",
+    "The paper has no BERT-base-cased row, so the closest comparison rows for a public BERT-base checkpoint are mBERT (-4.22%) and BERT-Large (-2.01%)."
+  ]
+}

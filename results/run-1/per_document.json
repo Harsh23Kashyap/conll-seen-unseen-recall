@@ -1,0 +1,1968 @@
+{
+ "conll2003": [
+  {
+   "gold_seen": 9,
+   "gold_unseen": 35,
+   "hit_seen": 9,
+   "hit_unseen": 32,
+   "n_gold": 44,
+   "n_pred": 43,
+   "tp": 41
+  },
+  {
+   "gold_seen": 10,
+   "gold_unseen": 44,
+   "hit_seen": 10,
+   "hit_unseen": 43,
+   "n_gold": 54,
+   "n_pred": 55,
+   "tp": 53
+  },
+  {
+   "gold_seen": 16,
+   "gold_unseen": 5,
+   "hit_seen": 15,
+   "hit_unseen": 4,
+   "n_gold": 21,
+   "n_pred": 21,
+   "tp": 19
+  },
+  {
+   "gold_seen": 34,
+   "gold_unseen": 54,
+   "hit_seen": 34,
+   "hit_unseen": 51,
+   "n_gold": 88,
+   "n_pred": 87,
+   "tp": 85
+  },
+  {
+   "gold_seen": 12,
+   "gold_unseen": 32,
+   "hit_seen": 12,
+   "hit_unseen": 30,
+   "n_gold": 44,
+   "n_pred": 43,
+   "tp": 42
+  },
+  {
+   "gold_seen": 16,
+   "gold_unseen": 13,
+   "hit_seen": 16,
+   "hit_unseen": 12,
+   "n_gold": 29,
+   "n_pred": 30,
+   "tp": 28
+  },
+  {
+   "gold_seen": 5,
+   "gold_unseen": 1,
+   "hit_seen": 5,
+   "hit_unseen": 0,
+   "n_gold": 6,
+   "n_pred": 5,
+   "tp": 5
+  },
+  {
+   "gold_seen": 4,
+   "gold_unseen": 8,
+   "hit_seen": 3,
+   "hit_unseen": 7,
+   "n_gold": 12,
+   "n_pred": 12,
+   "tp": 10
+  },
+  {
+   "gold_seen": 21,
+   "gold_unseen": 14,
+   "hit_seen": 21,
+   "hit_unseen": 13,
+   "n_gold": 35,
+   "n_pred": 36,
+   "tp": 34
+  },
+  {
+   "gold_seen": 3,
+   "gold_unseen": 8,
+   "hit_seen": 3,
+   "hit_unseen": 6,
+   "n_gold": 11,
+   "n_pred": 12,
+   "tp": 9
+  },
+  {
+   "gold_seen": 5,
+   "gold_unseen": 36,
+   "hit_seen": 3,
+   "hit_unseen": 31,
+   "n_gold": 41,
+   "n_pred": 45,
+   "tp": 34
+  },
+  {
+   "gold_seen": 2,
+   "gold_unseen": 23,
+   "hit_seen": 1,
+   "hit_unseen": 18,
+   "n_gold": 25,
+   "n_pred": 23,
+   "tp": 19
+  },
+  {
+   "gold_seen": 54,
+   "gold_unseen": 15,
+   "hit_seen": 54,
+   "hit_unseen": 10,
+   "n_gold": 69,
+   "n_pred": 67,
+   "tp": 64
+  },
+  {
+   "gold_seen": 5,
+   "gold_unseen": 2,
+   "hit_seen": 5,
+   "hit_unseen": 0,
+   "n_gold": 7,
+   "n_pred": 7,
+   "tp": 5
+  },
+  {
+   "gold_seen": 6,
+   "gold_unseen": 7,
+   "hit_seen": 5,
+   "hit_unseen": 5,
+   "n_gold": 13,
+   "n_pred": 13,
+   "tp": 10
+  },
+  {
+   "gold_seen": 8,
+   "gold_unseen": 3,
+   "hit_seen": 8,
+   "hit_unseen": 1,
+   "n_gold": 11,
+   "n_pred": 11,
+   "tp": 9
+  },
+  {
+   "gold_seen": 79,
+   "gold_unseen": 35,
+   "hit_seen": 76,
+   "hit_unseen": 34,
+   "n_gold": 114,
+   "n_pred": 113,
+   "tp": 110
+  },
+  {
+   "gold_seen": 10,
+   "gold_unseen": 6,
+   "hit_seen": 10,
+   "hit_unseen": 5,
+   "n_gold": 16,
+   "n_pred": 16,
+   "tp": 15
+  },
+  {
+   "gold_seen": 27,
+   "gold_unseen": 20,
+   "hit_seen": 22,
+   "hit_unseen": 18,
+   "n_gold": 47,
+   "n_pred": 46,
+   "tp": 40
+  },
+  {
+   "gold_seen": 5,
+   "gold_unseen": 13,
+   "hit_seen": 4,
+   "hit_unseen": 12,
+   "n_gold": 18,
+   "n_pred": 19,
+   "tp": 16
+  },
+  {
+   "gold_seen": 9,
+   "gold_unseen": 17,
+   "hit_seen": 5,
+   "hit_unseen": 17,
+   "n_gold": 26,
+   "n_pred": 27,
+   "tp": 22
+  },
+  {
+   "gold_seen": 21,
+   "gold_unseen": 36,
+   "hit_seen": 18,
+   "hit_unseen": 28,
+   "n_gold": 57,
+   "n_pred": 55,
+   "tp": 46
+  },
+  {
+   "gold_seen": 7,
+   "gold_unseen": 2,
+   "hit_seen": 6,
+   "hit_unseen": 1,
+   "n_gold": 9,
+   "n_pred": 9,
+   "tp": 7
+  },
+  {
+   "gold_seen": 5,
+   "gold_unseen": 2,
+   "hit_seen": 3,
+   "hit_unseen": 1,
+   "n_gold": 7,
+   "n_pred": 6,
+   "tp": 4
+  },
+  {
+   "gold_seen": 4,
+   "gold_unseen": 3,
+   "hit_seen": 4,
+   "hit_unseen": 3,
+   "n_gold": 7,
+   "n_pred": 8,
+   "tp": 7
+  },
+  {
+   "gold_seen": 2,
+   "gold_unseen": 4,
+   "hit_seen": 2,
+   "hit_unseen": 4,
+   "n_gold": 6,
+   "n_pred": 6,
+   "tp": 6
+  },
+  {
+   "gold_seen": 25,
+   "gold_unseen": 20,
+   "hit_seen": 23,
+   "hit_unseen": 16,
+   "n_gold": 45,
+   "n_pred": 46,
+   "tp": 39
+  },
+  {
+   "gold_seen": 8,
+   "gold_unseen": 2,
+   "hit_seen": 8,
+   "hit_unseen": 2,
+   "n_gold": 10,
+   "n_pred": 10,
+   "tp": 10
+  },
+  {
+   "gold_seen": 4,
+   "gold_unseen": 13,
+   "hit_seen": 4,
+   "hit_unseen": 12,
+   "n_gold": 17,
+   "n_pred": 16,
+   "tp": 16
+  },
+  {
+   "gold_seen": 5,
+   "gold_unseen": 8,
+   "hit_seen": 5,
+   "hit_unseen": 8,
+   "n_gold": 13,
+   "n_pred": 14,
+   "tp": 13
+  },
+  {
+   "gold_seen": 7,
+   "gold_unseen": 1,
+   "hit_seen": 7,
+   "hit_unseen": 1,
+   "n_gold": 8,
+   "n_pred": 8,
+   "tp": 8
+  },
+  {
+   "gold_seen": 6,
+   "gold_unseen": 2,
+   "hit_seen": 2,
+   "hit_unseen": 2,
+   "n_gold": 8,
+   "n_pred": 12,
+   "tp": 4
+  },
+  {
+   "gold_seen": 3,
+   "gold_unseen": 1,
+   "hit_seen": 3,
+   "hit_unseen": 1,
+   "n_gold": 4,
+   "n_pred": 4,
+   "tp": 4
+  },
+  {
+   "gold_seen": 7,
+   "gold_unseen": 5,
+   "hit_seen": 7,
+   "hit_unseen": 4,
+   "n_gold": 12,
+   "n_pred": 13,
+   "tp": 11
+  },
+  {
+   "gold_seen": 3,
+   "gold_unseen": 0,
+   "hit_seen": 3,
+   "hit_unseen": 0,
+   "n_gold": 3,
+   "n_pred": 3,
+   "tp": 3
+  },
+  {
+   "gold_seen": 20,
+   "gold_unseen": 55,
+   "hit_seen": 20,
+   "hit_unseen": 44,
+   "n_gold": 75,
+   "n_pred": 78,
+   "tp": 64
+  },
+  {
+   "gold_seen": 4,
+   "gold_unseen": 1,
+   "hit_seen": 4,
+   "hit_unseen": 1,
+   "n_gold": 5,
+   "n_pred": 5,
+   "tp": 5
+  },
+  {
+   "gold_seen": 29,
+   "gold_unseen": 14,
+   "hit_seen": 29,
+   "hit_unseen": 14,
+   "n_gold": 43,
+   "n_pred": 46,
+   "tp": 43
+  },
+  {
+   "gold_seen": 6,
+   "gold_unseen": 3,
+   "hit_seen": 6,
+   "hit_unseen": 2,
+   "n_gold": 9,
+   "n_pred": 9,
+   "tp": 8
+  },
+  {
+   "gold_seen": 12,
+   "gold_unseen": 7,
+   "hit_seen": 12,
+   "hit_unseen": 7,
+   "n_gold": 19,
+   "n_pred": 19,
+   "tp": 19
+  },
+  {
+   "gold_seen": 22,
+   "gold_unseen": 27,
+   "hit_seen": 21,
+   "hit_unseen": 22,
+   "n_gold": 49,
+   "n_pred": 50,
+   "tp": 43
+  },
+  {
+   "gold_seen": 2,
+   "gold_unseen": 3,
+   "hit_seen": 2,
+   "hit_unseen": 3,
+   "n_gold": 5,
+   "n_pred": 5,
+   "tp": 5
+  },
+  {
+   "gold_seen": 5,
+   "gold_unseen": 3,
+   "hit_seen": 5,
+   "hit_unseen": 3,
+   "n_gold": 8,
+   "n_pred": 9,
+   "tp": 8
+  },
+  {
+   "gold_seen": 6,
+   "gold_unseen": 7,
+   "hit_seen": 6,
+   "hit_unseen": 7,
+   "n_gold": 13,
+   "n_pred": 13,
+   "tp": 13
+  },
+  {
+   "gold_seen": 16,
+   "gold_unseen": 4,
+   "hit_seen": 16,
+   "hit_unseen": 3,
+   "n_gold": 20,
+   "n_pred": 22,
+   "tp": 19
+  },
+  {
+   "gold_seen": 3,
+   "gold_unseen": 4,
+   "hit_seen": 3,
+   "hit_unseen": 4,
+   "n_gold": 7,
+   "n_pred": 7,
+   "tp": 7
+  },
+  {
+   "gold_seen": 21,
+   "gold_unseen": 9,
+   "hit_seen": 21,
+   "hit_unseen": 8,
+   "n_gold": 30,
+   "n_pred": 30,
+   "tp": 29
+  },
+  {
+   "gold_seen": 14,
+   "gold_unseen": 3,
+   "hit_seen": 14,
+   "hit_unseen": 3,
+   "n_gold": 17,
+   "n_pred": 17,
+   "tp": 17
+  },
+  {
+   "gold_seen": 9,
+   "gold_unseen": 2,
+   "hit_seen": 8,
+   "hit_unseen": 2,
+   "n_gold": 11,
+   "n_pred": 11,
+   "tp": 10
+  },
+  {
+   "gold_seen": 5,
+   "gold_unseen": 2,
+   "hit_seen": 4,
+   "hit_unseen": 1,
+   "n_gold": 7,
+   "n_pred": 8,
+   "tp": 5
+  },
+  {
+   "gold_seen": 18,
+   "gold_unseen": 13,
+   "hit_seen": 17,
+   "hit_unseen": 12,
+   "n_gold": 31,
+   "n_pred": 31,
+   "tp": 29
+  },
+  {
+   "gold_seen": 7,
+   "gold_unseen": 14,
+   "hit_seen": 7,
+   "hit_unseen": 13,
+   "n_gold": 21,
+   "n_pred": 21,
+   "tp": 20
+  },
+  {
+   "gold_seen": 6,
+   "gold_unseen": 0,
+   "hit_seen": 6,
+   "hit_unseen": 0,
+   "n_gold": 6,
+   "n_pred": 6,
+   "tp": 6
+  },
+  {
+   "gold_seen": 11,
+   "gold_unseen": 7,
+   "hit_seen": 10,
+   "hit_unseen": 6,
+   "n_gold": 18,
+   "n_pred": 19,
+   "tp": 16
+  },
+  {
+   "gold_seen": 7,
+   "gold_unseen": 5,
+   "hit_seen": 7,
+   "hit_unseen": 5,
+   "n_gold": 12,
+   "n_pred": 12,
+   "tp": 12
+  },
+  {
+   "gold_seen": 3,
+   "gold_unseen": 4,
+   "hit_seen": 3,
+   "hit_unseen": 3,
+   "n_gold": 7,
+   "n_pred": 9,
+   "tp": 6
+  },
+  {
+   "gold_seen": 7,
+   "gold_unseen": 18,
+   "hit_seen": 7,
+   "hit_unseen": 18,
+   "n_gold": 25,
+   "n_pred": 25,
+   "tp": 25
+  },
+  {
+   "gold_seen": 7,
+   "gold_unseen": 7,
+   "hit_seen": 7,
+   "hit_unseen": 6,
+   "n_gold": 14,
+   "n_pred": 14,
+   "tp": 13
+  },
+  {
+   "gold_seen": 26,
+   "gold_unseen": 24,
+   "hit_seen": 25,
+   "hit_unseen": 21,
+   "n_gold": 50,
+   "n_pred": 49,
+   "tp": 46
+  },
+  {
+   "gold_seen": 44,
+   "gold_unseen": 26,
+   "hit_seen": 43,
+   "hit_unseen": 23,
+   "n_gold": 70,
+   "n_pred": 69,
+   "tp": 66
+  },
+  {
+   "gold_seen": 14,
+   "gold_unseen": 24,
+   "hit_seen": 14,
+   "hit_unseen": 23,
+   "n_gold": 38,
+   "n_pred": 39,
+   "tp": 37
+  },
+  {
+   "gold_seen": 1,
+   "gold_unseen": 7,
+   "hit_seen": 1,
+   "hit_unseen": 6,
+   "n_gold": 8,
+   "n_pred": 10,
+   "tp": 7
+  },
+  {
+   "gold_seen": 8,
+   "gold_unseen": 17,
+   "hit_seen": 7,
+   "hit_unseen": 13,
+   "n_gold": 25,
+   "n_pred": 25,
+   "tp": 20
+  },
+  {
+   "gold_seen": 7,
+   "gold_unseen": 0,
+   "hit_seen": 7,
+   "hit_unseen": 0,
+   "n_gold": 7,
+   "n_pred": 7,
+   "tp": 7
+  },
+  {
+   "gold_seen": 0,
+   "gold_unseen": 5,
+   "hit_seen": 0,
+   "hit_unseen": 5,
+   "n_gold": 5,
+   "n_pred": 6,
+   "tp": 5
+  },
+  {
+   "gold_seen": 5,
+   "gold_unseen": 14,
+   "hit_seen": 4,
+   "hit_unseen": 11,
+   "n_gold": 19,
+   "n_pred": 18,
+   "tp": 15
+  },
+  {
+   "gold_seen": 26,
+   "gold_unseen": 13,
+   "hit_seen": 26,
+   "hit_unseen": 13,
+   "n_gold": 39,
+   "n_pred": 39,
+   "tp": 39
+  },
+  {
+   "gold_seen": 8,
+   "gold_unseen": 2,
+   "hit_seen": 8,
+   "hit_unseen": 1,
+   "n_gold": 10,
+   "n_pred": 11,
+   "tp": 9
+  },
+  {
+   "gold_seen": 3,
+   "gold_unseen": 22,
+   "hit_seen": 3,
+   "hit_unseen": 21,
+   "n_gold": 25,
+   "n_pred": 28,
+   "tp": 24
+  },
+  {
+   "gold_seen": 7,
+   "gold_unseen": 0,
+   "hit_seen": 7,
+   "hit_unseen": 0,
+   "n_gold": 7,
+   "n_pred": 7,
+   "tp": 7
+  },
+  {
+   "gold_seen": 21,
+   "gold_unseen": 0,
+   "hit_seen": 20,
+   "hit_unseen": 0,
+   "n_gold": 21,
+   "n_pred": 21,
+   "tp": 20
+  },
+  {
+   "gold_seen": 13,
+   "gold_unseen": 11,
+   "hit_seen": 13,
+   "hit_unseen": 11,
+   "n_gold": 24,
+   "n_pred": 25,
+   "tp": 24
+  },
+  {
+   "gold_seen": 5,
+   "gold_unseen": 4,
+   "hit_seen": 5,
+   "hit_unseen": 4,
+   "n_gold": 9,
+   "n_pred": 9,
+   "tp": 9
+  },
+  {
+   "gold_seen": 27,
+   "gold_unseen": 1,
+   "hit_seen": 26,
+   "hit_unseen": 0,
+   "n_gold": 28,
+   "n_pred": 29,
+   "tp": 26
+  },
+  {
+   "gold_seen": 9,
+   "gold_unseen": 11,
+   "hit_seen": 9,
+   "hit_unseen": 5,
+   "n_gold": 20,
+   "n_pred": 20,
+   "tp": 14
+  },
+  {
+   "gold_seen": 7,
+   "gold_unseen": 13,
+   "hit_seen": 7,
+   "hit_unseen": 13,
+   "n_gold": 20,
+   "n_pred": 22,
+   "tp": 20
+  },
+  {
+   "gold_seen": 50,
+   "gold_unseen": 4,
+   "hit_seen": 50,
+   "hit_unseen": 4,
+   "n_gold": 54,
+   "n_pred": 55,
+   "tp": 54
+  },
+  {
+   "gold_seen": 18,
+   "gold_unseen": 0,
+   "hit_seen": 18,
+   "hit_unseen": 0,
+   "n_gold": 18,
+   "n_pred": 18,
+   "tp": 18
+  },
+  {
+   "gold_seen": 3,
+   "gold_unseen": 3,
+   "hit_seen": 3,
+   "hit_unseen": 2,
+   "n_gold": 6,
+   "n_pred": 7,
+   "tp": 5
+  },
+  {
+   "gold_seen": 4,
+   "gold_unseen": 0,
+   "hit_seen": 4,
+   "hit_unseen": 0,
+   "n_gold": 4,
+   "n_pred": 4,
+   "tp": 4
+  },
+  {
+   "gold_seen": 3,
+   "gold_unseen": 6,
+   "hit_seen": 2,
+   "hit_unseen": 3,
+   "n_gold": 9,
+   "n_pred": 7,
+   "tp": 5
+  },
+  {
+   "gold_seen": 1,
+   "gold_unseen": 9,
+   "hit_seen": 1,
+   "hit_unseen": 8,
+   "n_gold": 10,
+   "n_pred": 11,
+   "tp": 9
+  },
+  {
+   "gold_seen": 19,
+   "gold_unseen": 13,
+   "hit_seen": 19,
+   "hit_unseen": 11,
+   "n_gold": 32,
+   "n_pred": 33,
+   "tp": 30
+  },
+  {
+   "gold_seen": 15,
+   "gold_unseen": 5,
+   "hit_seen": 15,
+   "hit_unseen": 5,
+   "n_gold": 20,
+   "n_pred": 20,
+   "tp": 20
+  },
+  {
+   "gold_seen": 10,
+   "gold_unseen": 13,
+   "hit_seen": 10,
+   "hit_unseen": 8,
+   "n_gold": 23,
+   "n_pred": 25,
+   "tp": 18
+  },
+  {
+   "gold_seen": 4,
+   "gold_unseen": 3,
+   "hit_seen": 3,
+   "hit_unseen": 3,
+   "n_gold": 7,
+   "n_pred": 7,
+   "tp": 6
+  },
+  {
+   "gold_seen": 7,
+   "gold_unseen": 2,
+   "hit_seen": 7,
+   "hit_unseen": 2,
+   "n_gold": 9,
+   "n_pred": 9,
+   "tp": 9
+  },
+  {
+   "gold_seen": 3,
+   "gold_unseen": 0,
+   "hit_seen": 3,
+   "hit_unseen": 0,
+   "n_gold": 3,
+   "n_pred": 3,
+   "tp": 3
+  },
+  {
+   "gold_seen": 10,
+   "gold_unseen": 2,
+   "hit_seen": 10,
+   "hit_unseen": 2,
+   "n_gold": 12,
+   "n_pred": 12,
+   "tp": 12
+  },
+  {
+   "gold_seen": 3,
+   "gold_unseen": 7,
+   "hit_seen": 3,
+   "hit_unseen": 5,
+   "n_gold": 10,
+   "n_pred": 9,
+   "tp": 8
+  },
+  {
+   "gold_seen": 4,
+   "gold_unseen": 0,
+   "hit_seen": 4,
+   "hit_unseen": 0,
+   "n_gold": 4,
+   "n_pred": 4,
+   "tp": 4
+  },
+  {
+   "gold_seen": 4,
+   "gold_unseen": 3,
+   "hit_seen": 4,
+   "hit_unseen": 1,
+   "n_gold": 7,
+   "n_pred": 8,
+   "tp": 5
+  },
+  {
+   "gold_seen": 6,
+   "gold_unseen": 2,
+   "hit_seen": 6,
+   "hit_unseen": 2,
+   "n_gold": 8,
+   "n_pred": 9,
+   "tp": 8
+  },
+  {
+   "gold_seen": 9,
+   "gold_unseen": 4,
+   "hit_seen": 8,
+   "hit_unseen": 4,
+   "n_gold": 13,
+   "n_pred": 12,
+   "tp": 12
+  },
+  {
+   "gold_seen": 5,
+   "gold_unseen": 8,
+   "hit_seen": 5,
+   "hit_unseen": 8,
+   "n_gold": 13,
+   "n_pred": 13,
+   "tp": 13
+  },
+  {
+   "gold_seen": 6,
+   "gold_unseen": 5,
+   "hit_seen": 5,
+   "hit_unseen": 5,
+   "n_gold": 11,
+   "n_pred": 11,
+   "tp": 10
+  },
+  {
+   "gold_seen": 16,
+   "gold_unseen": 11,
+   "hit_seen": 13,
+   "hit_unseen": 10,
+   "n_gold": 27,
+   "n_pred": 28,
+   "tp": 23
+  },
+  {
+   "gold_seen": 5,
+   "gold_unseen": 8,
+   "hit_seen": 5,
+   "hit_unseen": 8,
+   "n_gold": 13,
+   "n_pred": 13,
+   "tp": 13
+  },
+  {
+   "gold_seen": 4,
+   "gold_unseen": 1,
+   "hit_seen": 4,
+   "hit_unseen": 1,
+   "n_gold": 5,
+   "n_pred": 5,
+   "tp": 5
+  },
+  {
+   "gold_seen": 8,
+   "gold_unseen": 7,
+   "hit_seen": 8,
+   "hit_unseen": 7,
+   "n_gold": 15,
+   "n_pred": 16,
+   "tp": 15
+  },
+  {
+   "gold_seen": 4,
+   "gold_unseen": 3,
+   "hit_seen": 4,
+   "hit_unseen": 3,
+   "n_gold": 7,
+   "n_pred": 7,
+   "tp": 7
+  },
+  {
+   "gold_seen": 20,
+   "gold_unseen": 36,
+   "hit_seen": 19,
+   "hit_unseen": 31,
+   "n_gold": 56,
+   "n_pred": 57,
+   "tp": 50
+  },
+  {
+   "gold_seen": 23,
+   "gold_unseen": 27,
+   "hit_seen": 22,
+   "hit_unseen": 26,
+   "n_gold": 50,
+   "n_pred": 51,
+   "tp": 48
+  },
+  {
+   "gold_seen": 5,
+   "gold_unseen": 10,
+   "hit_seen": 5,
+   "hit_unseen": 10,
+   "n_gold": 15,
+   "n_pred": 16,
+   "tp": 15
+  },
+  {
+   "gold_seen": 13,
+   "gold_unseen": 17,
+   "hit_seen": 13,
+   "hit_unseen": 10,
+   "n_gold": 30,
+   "n_pred": 29,
+   "tp": 23
+  },
+  {
+   "gold_seen": 4,
+   "gold_unseen": 12,
+   "hit_seen": 3,
+   "hit_unseen": 10,
+   "n_gold": 16,
+   "n_pred": 16,
+   "tp": 13
+  },
+  {
+   "gold_seen": 6,
+   "gold_unseen": 4,
+   "hit_seen": 5,
+   "hit_unseen": 4,
+   "n_gold": 10,
+   "n_pred": 10,
+   "tp": 9
+  },
+  {
+   "gold_seen": 10,
+   "gold_unseen": 18,
+   "hit_seen": 9,
+   "hit_unseen": 12,
+   "n_gold": 28,
+   "n_pred": 27,
+   "tp": 21
+  },
+  {
+   "gold_seen": 19,
+   "gold_unseen": 12,
+   "hit_seen": 19,
+   "hit_unseen": 10,
+   "n_gold": 31,
+   "n_pred": 31,
+   "tp": 29
+  },
+  {
+   "gold_seen": 6,
+   "gold_unseen": 3,
+   "hit_seen": 6,
+   "hit_unseen": 3,
+   "n_gold": 9,
+   "n_pred": 9,
+   "tp": 9
+  },
+  {
+   "gold_seen": 7,
+   "gold_unseen": 13,
+   "hit_seen": 7,
+   "hit_unseen": 9,
+   "n_gold": 20,
+   "n_pred": 21,
+   "tp": 16
+  },
+  {
+   "gold_seen": 4,
+   "gold_unseen": 11,
+   "hit_seen": 4,
+   "hit_unseen": 8,
+   "n_gold": 15,
+   "n_pred": 14,
+   "tp": 12
+  },
+  {
+   "gold_seen": 9,
+   "gold_unseen": 28,
+   "hit_seen": 9,
+   "hit_unseen": 27,
+   "n_gold": 37,
+   "n_pred": 38,
+   "tp": 36
+  },
+  {
+   "gold_seen": 9,
+   "gold_unseen": 19,
+   "hit_seen": 8,
+   "hit_unseen": 17,
+   "n_gold": 28,
+   "n_pred": 27,
+   "tp": 25
+  },
+  {
+   "gold_seen": 13,
+   "gold_unseen": 39,
+   "hit_seen": 13,
+   "hit_unseen": 38,
+   "n_gold": 52,
+   "n_pred": 53,
+   "tp": 51
+  },
+  {
+   "gold_seen": 1,
+   "gold_unseen": 21,
+   "hit_seen": 1,
+   "hit_unseen": 16,
+   "n_gold": 22,
+   "n_pred": 21,
+   "tp": 17
+  },
+  {
+   "gold_seen": 3,
+   "gold_unseen": 6,
+   "hit_seen": 3,
+   "hit_unseen": 5,
+   "n_gold": 9,
+   "n_pred": 9,
+   "tp": 8
+  },
+  {
+   "gold_seen": 13,
+   "gold_unseen": 8,
+   "hit_seen": 12,
+   "hit_unseen": 6,
+   "n_gold": 21,
+   "n_pred": 21,
+   "tp": 18
+  },
+  {
+   "gold_seen": 22,
+   "gold_unseen": 5,
+   "hit_seen": 22,
+   "hit_unseen": 3,
+   "n_gold": 27,
+   "n_pred": 28,
+   "tp": 25
+  },
+  {
+   "gold_seen": 18,
+   "gold_unseen": 10,
+   "hit_seen": 18,
+   "hit_unseen": 7,
+   "n_gold": 28,
+   "n_pred": 27,
+   "tp": 25
+  }
+ ],
+ "conllpp": [
+  {
+   "gold_seen": 14,
+   "gold_unseen": 4,
+   "hit_seen": 13,
+   "hit_unseen": 4,
+   "n_gold": 18,
+   "n_pred": 18,
+   "tp": 17
+  },
+  {
+   "gold_seen": 10,
+   "gold_unseen": 4,
+   "hit_seen": 9,
+   "hit_unseen": 4,
+   "n_gold": 14,
+   "n_pred": 13,
+   "tp": 13
+  },
+  {
+   "gold_seen": 18,
+   "gold_unseen": 6,
+   "hit_seen": 17,
+   "hit_unseen": 4,
+   "n_gold": 24,
+   "n_pred": 24,
+   "tp": 21
+  },
+  {
+   "gold_seen": 14,
+   "gold_unseen": 8,
+   "hit_seen": 13,
+   "hit_unseen": 2,
+   "n_gold": 22,
+   "n_pred": 17,
+   "tp": 15
+  },
+  {
+   "gold_seen": 6,
+   "gold_unseen": 12,
+   "hit_seen": 6,
+   "hit_unseen": 10,
+   "n_gold": 18,
+   "n_pred": 18,
+   "tp": 16
+  },
+  {
+   "gold_seen": 13,
+   "gold_unseen": 16,
+   "hit_seen": 12,
+   "hit_unseen": 12,
+   "n_gold": 29,
+   "n_pred": 30,
+   "tp": 24
+  },
+  {
+   "gold_seen": 5,
+   "gold_unseen": 8,
+   "hit_seen": 5,
+   "hit_unseen": 7,
+   "n_gold": 13,
+   "n_pred": 13,
+   "tp": 12
+  },
+  {
+   "gold_seen": 17,
+   "gold_unseen": 16,
+   "hit_seen": 16,
+   "hit_unseen": 11,
+   "n_gold": 33,
+   "n_pred": 33,
+   "tp": 27
+  },
+  {
+   "gold_seen": 12,
+   "gold_unseen": 21,
+   "hit_seen": 11,
+   "hit_unseen": 15,
+   "n_gold": 33,
+   "n_pred": 33,
+   "tp": 26
+  },
+  {
+   "gold_seen": 9,
+   "gold_unseen": 17,
+   "hit_seen": 9,
+   "hit_unseen": 15,
+   "n_gold": 26,
+   "n_pred": 24,
+   "tp": 24
+  },
+  {
+   "gold_seen": 4,
+   "gold_unseen": 5,
+   "hit_seen": 4,
+   "hit_unseen": 5,
+   "n_gold": 9,
+   "n_pred": 9,
+   "tp": 9
+  },
+  {
+   "gold_seen": 14,
+   "gold_unseen": 5,
+   "hit_seen": 13,
+   "hit_unseen": 5,
+   "n_gold": 19,
+   "n_pred": 18,
+   "tp": 18
+  },
+  {
+   "gold_seen": 7,
+   "gold_unseen": 8,
+   "hit_seen": 7,
+   "hit_unseen": 7,
+   "n_gold": 15,
+   "n_pred": 15,
+   "tp": 14
+  },
+  {
+   "gold_seen": 9,
+   "gold_unseen": 11,
+   "hit_seen": 8,
+   "hit_unseen": 10,
+   "n_gold": 20,
+   "n_pred": 21,
+   "tp": 18
+  },
+  {
+   "gold_seen": 9,
+   "gold_unseen": 35,
+   "hit_seen": 7,
+   "hit_unseen": 26,
+   "n_gold": 44,
+   "n_pred": 42,
+   "tp": 33
+  },
+  {
+   "gold_seen": 10,
+   "gold_unseen": 7,
+   "hit_seen": 9,
+   "hit_unseen": 6,
+   "n_gold": 17,
+   "n_pred": 17,
+   "tp": 15
+  },
+  {
+   "gold_seen": 11,
+   "gold_unseen": 8,
+   "hit_seen": 10,
+   "hit_unseen": 8,
+   "n_gold": 19,
+   "n_pred": 19,
+   "tp": 18
+  },
+  {
+   "gold_seen": 13,
+   "gold_unseen": 5,
+   "hit_seen": 13,
+   "hit_unseen": 5,
+   "n_gold": 18,
+   "n_pred": 18,
+   "tp": 18
+  },
+  {
+   "gold_seen": 5,
+   "gold_unseen": 6,
+   "hit_seen": 5,
+   "hit_unseen": 6,
+   "n_gold": 11,
+   "n_pred": 11,
+   "tp": 11
+  },
+  {
+   "gold_seen": 7,
+   "gold_unseen": 2,
+   "hit_seen": 6,
+   "hit_unseen": 2,
+   "n_gold": 9,
+   "n_pred": 9,
+   "tp": 8
+  },
+  {
+   "gold_seen": 8,
+   "gold_unseen": 21,
+   "hit_seen": 8,
+   "hit_unseen": 18,
+   "n_gold": 29,
+   "n_pred": 29,
+   "tp": 26
+  },
+  {
+   "gold_seen": 7,
+   "gold_unseen": 29,
+   "hit_seen": 7,
+   "hit_unseen": 25,
+   "n_gold": 36,
+   "n_pred": 36,
+   "tp": 32
+  },
+  {
+   "gold_seen": 22,
+   "gold_unseen": 35,
+   "hit_seen": 20,
+   "hit_unseen": 31,
+   "n_gold": 57,
+   "n_pred": 56,
+   "tp": 51
+  },
+  {
+   "gold_seen": 18,
+   "gold_unseen": 13,
+   "hit_seen": 18,
+   "hit_unseen": 10,
+   "n_gold": 31,
+   "n_pred": 31,
+   "tp": 28
+  },
+  {
+   "gold_seen": 6,
+   "gold_unseen": 3,
+   "hit_seen": 5,
+   "hit_unseen": 3,
+   "n_gold": 9,
+   "n_pred": 8,
+   "tp": 8
+  },
+  {
+   "gold_seen": 4,
+   "gold_unseen": 6,
+   "hit_seen": 3,
+   "hit_unseen": 5,
+   "n_gold": 10,
+   "n_pred": 9,
+   "tp": 8
+  },
+  {
+   "gold_seen": 4,
+   "gold_unseen": 14,
+   "hit_seen": 4,
+   "hit_unseen": 13,
+   "n_gold": 18,
+   "n_pred": 17,
+   "tp": 17
+  },
+  {
+   "gold_seen": 4,
+   "gold_unseen": 15,
+   "hit_seen": 4,
+   "hit_unseen": 14,
+   "n_gold": 19,
+   "n_pred": 19,
+   "tp": 18
+  },
+  {
+   "gold_seen": 1,
+   "gold_unseen": 38,
+   "hit_seen": 1,
+   "hit_unseen": 31,
+   "n_gold": 39,
+   "n_pred": 42,
+   "tp": 32
+  },
+  {
+   "gold_seen": 5,
+   "gold_unseen": 6,
+   "hit_seen": 5,
+   "hit_unseen": 6,
+   "n_gold": 11,
+   "n_pred": 11,
+   "tp": 11
+  },
+  {
+   "gold_seen": 14,
+   "gold_unseen": 24,
+   "hit_seen": 14,
+   "hit_unseen": 16,
+   "n_gold": 38,
+   "n_pred": 43,
+   "tp": 30
+  },
+  {
+   "gold_seen": 42,
+   "gold_unseen": 19,
+   "hit_seen": 41,
+   "hit_unseen": 9,
+   "n_gold": 61,
+   "n_pred": 59,
+   "tp": 50
+  },
+  {
+   "gold_seen": 1,
+   "gold_unseen": 6,
+   "hit_seen": 1,
+   "hit_unseen": 5,
+   "n_gold": 7,
+   "n_pred": 6,
+   "tp": 6
+  },
+  {
+   "gold_seen": 7,
+   "gold_unseen": 18,
+   "hit_seen": 6,
+   "hit_unseen": 15,
+   "n_gold": 25,
+   "n_pred": 25,
+   "tp": 21
+  },
+  {
+   "gold_seen": 9,
+   "gold_unseen": 19,
+   "hit_seen": 8,
+   "hit_unseen": 18,
+   "n_gold": 28,
+   "n_pred": 28,
+   "tp": 26
+  },
+  {
+   "gold_seen": 11,
+   "gold_unseen": 18,
+   "hit_seen": 10,
+   "hit_unseen": 14,
+   "n_gold": 29,
+   "n_pred": 30,
+   "tp": 24
+  },
+  {
+   "gold_seen": 9,
+   "gold_unseen": 19,
+   "hit_seen": 8,
+   "hit_unseen": 14,
+   "n_gold": 28,
+   "n_pred": 27,
+   "tp": 22
+  },
+  {
+   "gold_seen": 5,
+   "gold_unseen": 14,
+   "hit_seen": 4,
+   "hit_unseen": 14,
+   "n_gold": 19,
+   "n_pred": 19,
+   "tp": 18
+  },
+  {
+   "gold_seen": 3,
+   "gold_unseen": 44,
+   "hit_seen": 2,
+   "hit_unseen": 38,
+   "n_gold": 47,
+   "n_pred": 48,
+   "tp": 40
+  },
+  {
+   "gold_seen": 14,
+   "gold_unseen": 19,
+   "hit_seen": 13,
+   "hit_unseen": 17,
+   "n_gold": 33,
+   "n_pred": 35,
+   "tp": 30
+  },
+  {
+   "gold_seen": 1,
+   "gold_unseen": 7,
+   "hit_seen": 1,
+   "hit_unseen": 5,
+   "n_gold": 8,
+   "n_pred": 8,
+   "tp": 6
+  },
+  {
+   "gold_seen": 10,
+   "gold_unseen": 23,
+   "hit_seen": 10,
+   "hit_unseen": 17,
+   "n_gold": 33,
+   "n_pred": 33,
+   "tp": 27
+  },
+  {
+   "gold_seen": 9,
+   "gold_unseen": 6,
+   "hit_seen": 8,
+   "hit_unseen": 4,
+   "n_gold": 15,
+   "n_pred": 15,
+   "tp": 12
+  },
+  {
+   "gold_seen": 3,
+   "gold_unseen": 45,
+   "hit_seen": 3,
+   "hit_unseen": 18,
+   "n_gold": 48,
+   "n_pred": 45,
+   "tp": 21
+  },
+  {
+   "gold_seen": 12,
+   "gold_unseen": 40,
+   "hit_seen": 11,
+   "hit_unseen": 36,
+   "n_gold": 52,
+   "n_pred": 52,
+   "tp": 47
+  },
+  {
+   "gold_seen": 18,
+   "gold_unseen": 11,
+   "hit_seen": 17,
+   "hit_unseen": 7,
+   "n_gold": 29,
+   "n_pred": 27,
+   "tp": 24
+  },
+  {
+   "gold_seen": 14,
+   "gold_unseen": 13,
+   "hit_seen": 12,
+   "hit_unseen": 11,
+   "n_gold": 27,
+   "n_pred": 30,
+   "tp": 23
+  },
+  {
+   "gold_seen": 9,
+   "gold_unseen": 30,
+   "hit_seen": 8,
+   "hit_unseen": 21,
+   "n_gold": 39,
+   "n_pred": 36,
+   "tp": 29
+  },
+  {
+   "gold_seen": 25,
+   "gold_unseen": 15,
+   "hit_seen": 24,
+   "hit_unseen": 12,
+   "n_gold": 40,
+   "n_pred": 38,
+   "tp": 36
+  },
+  {
+   "gold_seen": 4,
+   "gold_unseen": 8,
+   "hit_seen": 3,
+   "hit_unseen": 4,
+   "n_gold": 12,
+   "n_pred": 14,
+   "tp": 7
+  },
+  {
+   "gold_seen": 13,
+   "gold_unseen": 12,
+   "hit_seen": 13,
+   "hit_unseen": 9,
+   "n_gold": 25,
+   "n_pred": 26,
+   "tp": 22
+  },
+  {
+   "gold_seen": 11,
+   "gold_unseen": 9,
+   "hit_seen": 10,
+   "hit_unseen": 5,
+   "n_gold": 20,
+   "n_pred": 20,
+   "tp": 15
+  },
+  {
+   "gold_seen": 14,
+   "gold_unseen": 11,
+   "hit_seen": 13,
+   "hit_unseen": 7,
+   "n_gold": 25,
+   "n_pred": 25,
+   "tp": 20
+  },
+  {
+   "gold_seen": 10,
+   "gold_unseen": 15,
+   "hit_seen": 9,
+   "hit_unseen": 9,
+   "n_gold": 25,
+   "n_pred": 25,
+   "tp": 18
+  },
+  {
+   "gold_seen": 11,
+   "gold_unseen": 45,
+   "hit_seen": 10,
+   "hit_unseen": 36,
+   "n_gold": 56,
+   "n_pred": 55,
+   "tp": 46
+  },
+  {
+   "gold_seen": 3,
+   "gold_unseen": 1,
+   "hit_seen": 3,
+   "hit_unseen": 1,
+   "n_gold": 4,
+   "n_pred": 4,
+   "tp": 4
+  },
+  {
+   "gold_seen": 1,
+   "gold_unseen": 40,
+   "hit_seen": 1,
+   "hit_unseen": 32,
+   "n_gold": 41,
+   "n_pred": 40,
+   "tp": 33
+  },
+  {
+   "gold_seen": 20,
+   "gold_unseen": 36,
+   "hit_seen": 19,
+   "hit_unseen": 32,
+   "n_gold": 56,
+   "n_pred": 57,
+   "tp": 51
+  },
+  {
+   "gold_seen": 2,
+   "gold_unseen": 3,
+   "hit_seen": 2,
+   "hit_unseen": 3,
+   "n_gold": 5,
+   "n_pred": 5,
+   "tp": 5
+  },
+  {
+   "gold_seen": 2,
+   "gold_unseen": 7,
+   "hit_seen": 2,
+   "hit_unseen": 6,
+   "n_gold": 9,
+   "n_pred": 8,
+   "tp": 8
+  },
+  {
+   "gold_seen": 8,
+   "gold_unseen": 14,
+   "hit_seen": 7,
+   "hit_unseen": 12,
+   "n_gold": 22,
+   "n_pred": 21,
+   "tp": 19
+  },
+  {
+   "gold_seen": 1,
+   "gold_unseen": 38,
+   "hit_seen": 1,
+   "hit_unseen": 31,
+   "n_gold": 39,
+   "n_pred": 41,
+   "tp": 32
+  },
+  {
+   "gold_seen": 14,
+   "gold_unseen": 10,
+   "hit_seen": 13,
+   "hit_unseen": 5,
+   "n_gold": 24,
+   "n_pred": 25,
+   "tp": 18
+  },
+  {
+   "gold_seen": 22,
+   "gold_unseen": 33,
+   "hit_seen": 21,
+   "hit_unseen": 30,
+   "n_gold": 55,
+   "n_pred": 54,
+   "tp": 51
+  },
+  {
+   "gold_seen": 20,
+   "gold_unseen": 26,
+   "hit_seen": 18,
+   "hit_unseen": 19,
+   "n_gold": 46,
+   "n_pred": 46,
+   "tp": 37
+  },
+  {
+   "gold_seen": 13,
+   "gold_unseen": 18,
+   "hit_seen": 12,
+   "hit_unseen": 14,
+   "n_gold": 31,
+   "n_pred": 29,
+   "tp": 26
+  },
+  {
+   "gold_seen": 3,
+   "gold_unseen": 7,
+   "hit_seen": 3,
+   "hit_unseen": 6,
+   "n_gold": 10,
+   "n_pred": 10,
+   "tp": 9
+  },
+  {
+   "gold_seen": 41,
+   "gold_unseen": 60,
+   "hit_seen": 41,
+   "hit_unseen": 52,
+   "n_gold": 101,
+   "n_pred": 102,
+   "tp": 93
+  },
+  {
+   "gold_seen": 4,
+   "gold_unseen": 14,
+   "hit_seen": 3,
+   "hit_unseen": 12,
+   "n_gold": 18,
+   "n_pred": 18,
+   "tp": 15
+  },
+  {
+   "gold_seen": 31,
+   "gold_unseen": 16,
+   "hit_seen": 31,
+   "hit_unseen": 16,
+   "n_gold": 47,
+   "n_pred": 47,
+   "tp": 47
+  },
+  {
+   "gold_seen": 10,
+   "gold_unseen": 13,
+   "hit_seen": 10,
+   "hit_unseen": 7,
+   "n_gold": 23,
+   "n_pred": 21,
+   "tp": 17
+  },
+  {
+   "gold_seen": 3,
+   "gold_unseen": 17,
+   "hit_seen": 2,
+   "hit_unseen": 9,
+   "n_gold": 20,
+   "n_pred": 17,
+   "tp": 11
+  },
+  {
+   "gold_seen": 1,
+   "gold_unseen": 37,
+   "hit_seen": 1,
+   "hit_unseen": 33,
+   "n_gold": 38,
+   "n_pred": 38,
+   "tp": 34
+  },
+  {
+   "gold_seen": 4,
+   "gold_unseen": 3,
+   "hit_seen": 4,
+   "hit_unseen": 3,
+   "n_gold": 7,
+   "n_pred": 7,
+   "tp": 7
+  },
+  {
+   "gold_seen": 3,
+   "gold_unseen": 16,
+   "hit_seen": 3,
+   "hit_unseen": 11,
+   "n_gold": 19,
+   "n_pred": 19,
+   "tp": 14
+  },
+  {
+   "gold_seen": 8,
+   "gold_unseen": 9,
+   "hit_seen": 7,
+   "hit_unseen": 8,
+   "n_gold": 17,
+   "n_pred": 17,
+   "tp": 15
+  },
+  {
+   "gold_seen": 3,
+   "gold_unseen": 7,
+   "hit_seen": 3,
+   "hit_unseen": 6,
+   "n_gold": 10,
+   "n_pred": 10,
+   "tp": 9
+  },
+  {
+   "gold_seen": 9,
+   "gold_unseen": 13,
+   "hit_seen": 8,
+   "hit_unseen": 11,
+   "n_gold": 22,
+   "n_pred": 21,
+   "tp": 19
+  },
+  {
+   "gold_seen": 2,
+   "gold_unseen": 32,
+   "hit_seen": 2,
+   "hit_unseen": 25,
+   "n_gold": 34,
+   "n_pred": 34,
+   "tp": 27
+  },
+  {
+   "gold_seen": 2,
+   "gold_unseen": 4,
+   "hit_seen": 2,
+   "hit_unseen": 3,
+   "n_gold": 6,
+   "n_pred": 7,
+   "tp": 5
+  },
+  {
+   "gold_seen": 35,
+   "gold_unseen": 21,
+   "hit_seen": 34,
+   "hit_unseen": 13,
+   "n_gold": 56,
+   "n_pred": 53,
+   "tp": 47
+  },
+  {
+   "gold_seen": 27,
+   "gold_unseen": 22,
+   "hit_seen": 26,
+   "hit_unseen": 19,
+   "n_gold": 49,
+   "n_pred": 51,
+   "tp": 45
+  },
+  {
+   "gold_seen": 16,
+   "gold_unseen": 49,
+   "hit_seen": 15,
+   "hit_unseen": 42,
+   "n_gold": 65,
+   "n_pred": 63,
+   "tp": 57
+  },
+  {
+   "gold_seen": 13,
+   "gold_unseen": 12,
+   "hit_seen": 12,
+   "hit_unseen": 10,
+   "n_gold": 25,
+   "n_pred": 26,
+   "tp": 22
+  },
+  {
+   "gold_seen": 0,
+   "gold_unseen": 4,
+   "hit_seen": 0,
+   "hit_unseen": 3,
+   "n_gold": 4,
+   "n_pred": 5,
+   "tp": 3
+  },
+  {
+   "gold_seen": 9,
+   "gold_unseen": 9,
+   "hit_seen": 9,
+   "hit_unseen": 7,
+   "n_gold": 18,
+   "n_pred": 18,
+   "tp": 16
+  },
+  {
+   "gold_seen": 12,
+   "gold_unseen": 13,
+   "hit_seen": 12,
+   "hit_unseen": 3,
+   "n_gold": 25,
+   "n_pred": 25,
+   "tp": 15
+  },
+  {
+   "gold_seen": 14,
+   "gold_unseen": 9,
+   "hit_seen": 13,
+   "hit_unseen": 9,
+   "n_gold": 23,
+   "n_pred": 23,
+   "tp": 22
+  },
+  {
+   "gold_seen": 0,
+   "gold_unseen": 33,
+   "hit_seen": 0,
+   "hit_unseen": 19,
+   "n_gold": 33,
+   "n_pred": 40,
+   "tp": 19
+  },
+  {
+   "gold_seen": 6,
+   "gold_unseen": 13,
+   "hit_seen": 6,
+   "hit_unseen": 10,
+   "n_gold": 19,
+   "n_pred": 19,
+   "tp": 16
+  },
+  {
+   "gold_seen": 18,
+   "gold_unseen": 18,
+   "hit_seen": 17,
+   "hit_unseen": 12,
+   "n_gold": 36,
+   "n_pred": 40,
+   "tp": 29
+  },
+  {
+   "gold_seen": 6,
+   "gold_unseen": 21,
+   "hit_seen": 5,
+   "hit_unseen": 19,
+   "n_gold": 27,
+   "n_pred": 26,
+   "tp": 24
+  },
+  {
+   "gold_seen": 6,
+   "gold_unseen": 14,
+   "hit_seen": 5,
+   "hit_unseen": 9,
+   "n_gold": 20,
+   "n_pred": 19,
+   "tp": 14
+  },
+  {
+   "gold_seen": 2,
+   "gold_unseen": 43,
+   "hit_seen": 2,
+   "hit_unseen": 30,
+   "n_gold": 45,
+   "n_pred": 46,
+   "tp": 32
+  },
+  {
+   "gold_seen": 15,
+   "gold_unseen": 12,
+   "hit_seen": 15,
+   "hit_unseen": 11,
+   "n_gold": 27,
+   "n_pred": 28,
+   "tp": 26
+  },
+  {
+   "gold_seen": 32,
+   "gold_unseen": 75,
+   "hit_seen": 32,
+   "hit_unseen": 70,
+   "n_gold": 107,
+   "n_pred": 112,
+   "tp": 102
+  },
+  {
+   "gold_seen": 31,
+   "gold_unseen": 14,
+   "hit_seen": 30,
+   "hit_unseen": 9,
+   "n_gold": 45,
+   "n_pred": 46,
+   "tp": 39
+  },
+  {
+   "gold_seen": 7,
+   "gold_unseen": 8,
+   "hit_seen": 6,
+   "hit_unseen": 7,
+   "n_gold": 15,
+   "n_pred": 15,
+   "tp": 13
+  }
+ ]
+}

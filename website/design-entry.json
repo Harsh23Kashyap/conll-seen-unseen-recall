@@ -1,0 +1,9 @@
+{
+ "slug": "conll-seen-unseen-recall",
+ "institution": "Georgia Tech",
+ "area": "named entity recognition: test-set drift",
+ "accent": "#0e04c1",
+ "type_pairing": "Rockwell headings / Seravek text / Menlo tag marks",
+ "archetype": "two-dateline ledger split: question and paper left, seen and unseen recall ledger right",
+ "signature": "bracketed entity tag marks beside each recall figure"
+}

@@ -1,0 +1,12 @@
+{
+ "ci95": [
+  6.088297111886398,
+  11.632944075475782
+ ],
+ "documents": 120,
+ "passed": true,
+ "resamples": 2000,
+ "seed": 0,
+ "seen_minus_unseen_recall_points": 8.84703196347032,
+ "source": "results/rerun-1/per_document.json"
+}

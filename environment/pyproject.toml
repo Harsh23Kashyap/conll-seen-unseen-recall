@@ -1,0 +1,17 @@
+[project]
+name = "conll-drift-eval"
+version = "0.1.0"
+requires-python = "==3.12.*"
+dependencies = [
+  "torch==2.5.1",
+  "transformers==4.46.3",
+  "tokenizers==0.20.3",
+  "safetensors==0.4.5",
+  "huggingface-hub==0.26.2",
+  "seqeval==1.2.2",
+  "numpy==1.26.4",
+  "pytest==8.3.3",
+]
+
+[tool.uv]
+package = false

@@ -1,0 +1,45 @@
+{
+ "ran": true,
+ "command": "cd ../../toolkit && python3 -m prt heavy -- python3 ./scripts/run_extension.py run-1",
+ "started": "2026-12-05T17:01:16+05:30",
+ "finished": "2026-12-05T17:02:29+05:30",
+ "exit_code": 0,
+ "outputs": [
+  "results/run-1/summary.json",
+  "results/run-1/per_document.json",
+  "results/run-1.receipt.json.gz",
+  "results/progress.jsonl",
+  "results/amendment-1-mechanism/mechanism-check.json"
+ ],
+ "receipts": 1,
+ "primary": {
+  "endpoint": "within_drop_points",
+  "value": 5.654993451050306,
+  "ci95": [
+   2.736312454650014,
+   8.653831619897968
+  ],
+  "threshold_points": 1.0,
+  "outcome": "H_drift (95% interval lower bound above 1.0)"
+ },
+ "checks": {
+  "unseen_floor_300": {
+   "conll2003": 1314,
+   "conllpp": 1738,
+   "ok": true
+  },
+  "mechanism": {
+   "file": "results/amendment-1-mechanism/mechanism-check.json",
+   "ok": true,
+   "amendment": "AMENDMENT-1.md"
+  },
+  "ordering_delta_f1_below_0": {
+   "value": -6.8521975761794875,
+   "ok": true
+  }
+ },
+ "amendments": [
+  "AMENDMENT-1.md"
+ ],
+ "notes": "receipts counts the one expensive call (tagging); the mechanism check re-reads run-1 counts and has no receipt."
+}

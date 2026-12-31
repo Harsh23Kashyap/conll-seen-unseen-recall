@@ -3,7 +3,7 @@
   <div class="lede">
     <div>
       <p class="dateline">Question</p>
-      <h1>How much of the CoNLL++ recall drop comes from unfamiliar names?</h1>
+      <h1>How much of the CoNLL++ recall drop comes from unseen mentions?</h1>
       <p>Liu and Ritter (ACL 2023) built CoNLL++, newer Reuters news annotated the CoNLL-2003 way, and retested taggers trained on CoNLL-2003. They report F1 changes of ${e("C11",0)} for mBERT and ${e("C11",1)} for BERT-Large and trace most loss to temporal drift, not to years of reuse of the old test set.</p>
       <p>CoNLL++ also holds more names the tagger never saw in training. We asked how much of one tagger's recall drop is left once that mix is held fixed.</p>
       <p><a class="action" href="#desk" id="open-saved">Open the saved case in the document desk</a></p>

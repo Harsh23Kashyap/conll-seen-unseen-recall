@@ -86,3 +86,10 @@ details ul { padding-left: 20px; max-width: 42rem; }
 footer { border-top: 1px solid var(--hair); padding-top: 16px; padding-bottom: 32px; color: var(--muted); font-size: 0.9375rem; }
 .controls > span { overflow-wrap: anywhere; min-width: 0; }
 h1, h2, h3, .dateline, .big .unit { overflow-wrap: break-word; }
+
+@media (max-width: 480px) {
+  main :is(h1, h2, p, a, code) { overflow-wrap: anywhere; }
+  .desk .field { min-width: 0; max-width: 100%; overflow: clip; }
+  .desk .field select { width: 100%; min-width: 0; min-height: 1.65em; }
+  .desk .field select:focus-visible { outline-offset: -3px; }
+}

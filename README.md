@@ -1,5 +1,8 @@
 # Seen and unseen mentions in the CoNLL++ recall drop
 
+[Open the study and case explorer](https://harsh23kashyap.github.io/conll-seen-unseen-recall/)
+
+
 This project measures how much of one named entity tagger's recall drop on CoNLL++ (Liu and Ritter, ACL 2023, arXiv 2212.09747v2) is left once the share of mentions unseen in CoNLL-2003 train is held fixed.
 
 ## Question

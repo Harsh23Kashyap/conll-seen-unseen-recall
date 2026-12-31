@@ -72,19 +72,19 @@ function render(data: Data): void {
   <div class="lede">
     <div>
       <p class="dateline">Question</p>
-      <h1>When a CoNLL-2003 tagger reads CoNLL++, is the recall drop only about new names?</h1>
+      <h1>How much of the CoNLL++ recall drop comes from unfamiliar names?</h1>
       <p>Liu and Ritter (ACL 2023) built CoNLL++, newer Reuters news annotated the CoNLL-2003 way, and retested taggers trained on CoNLL-2003. They report F1 changes of ${v("C11", 0)} for mBERT and ${v("C11", 1)} for BERT-Large and trace most loss to temporal drift, not to years of reuse of the old test set.</p>
       <p>CoNLL++ also holds more names the tagger never saw in training. We asked how much of one tagger's recall drop is left once that mix is held fixed.</p>
       <p><a class="action" href="#desk" id="open-saved">Open the saved case in the document desk</a></p>
     </div>
-    <div class="card" aria-labelledby="result-h">
+    <section class="card" aria-labelledby="result-h">
       <p class="dateline" style="margin-top:0">Our result, dslim/bert-base-NER</p>
       <h2 id="result-h">Recall drop left with the unseen share held fixed</h2>
       <p class="big">${v("C1", 0)} <span class="unit">recall points, ${v("C1", 1)} interval ${v("C1", 2)} to ${v("C1", 3)}</span></p>
       <p>Out of a total drop of ${v("C3", 0)} points: recall went from ${v("C3", 1)} (${v("C3", 2)} of ${v("C3", 3)} gold entities) to ${v("C3", 4)} (${v("C3", 5)} of ${v("C3", 6)}). The lower bound clears the ${v("C2", 0)} point threshold set before the run.</p>
       <p><strong>Control:</strong> CoNLL-2003 recall reweighted to the CoNLL++ unseen share is ${v("C7", 0)}, against ${v("C7", 1)} measured on CoNLL++.</p>
       <p class="muted"><strong>Saved case:</strong> ${esc(savedCase.label)}, ${savedCase.counts.gold_unseen} of ${savedCase.counts.n_gold} gold mentions unseen, unseen recall ${pct(savedCase.counts.hit_unseen, savedCase.counts.gold_unseen)}.</p>
-    </div>
+    </section>
   </div>
 
   <section aria-labelledby="paper-h">
@@ -202,7 +202,7 @@ function render(data: Data): void {
   const playBtn = document.querySelector<HTMLButtonElement>("#play")!;
   const pauseBtn = document.querySelector<HTMLButtonElement>("#pause")!;
   const playState = document.querySelector<HTMLElement>("#playstate")!;
-  const show = (i: number | null): void => rows.forEach((r, j) => r.classList.toggle("dim", i !== null && j !== i));
+  const show = (i: number | null): void => rows.forEach((r, j) => r.classList.toggle("is-current", i === j));
   const pb = new Playback(rows.length, 900, (i) => show(i), (s) => { playState.textContent = s; if (s === "done") show(null); });
   playBtn.addEventListener("click", () => { pb.reset(); pb.play(); });
   pauseBtn.addEventListener("click", () => pb.pause());
